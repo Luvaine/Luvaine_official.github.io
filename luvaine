@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luvaine - Lujo y Calma</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #faf8f5;
+            color: #333;
+            text-align: center;
+            padding: 50px;
+        }
+        header {
+            font-size: 2.5rem;
+            color: #b89b5e;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+        footer {
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <header>Luvaine</header>
+    <p>
+        Un espacio donde el lujo se encuentra con la calma.<br>
+        Inspiramos silencio, serenidad y bienestar en cada momento.
+    </p>
+    <footer>
+        © 2025 Luvaine. Todos los derechos reservados.
+    </footer>
+</body>
+</html>
